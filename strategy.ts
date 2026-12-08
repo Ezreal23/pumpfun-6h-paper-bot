@@ -21,7 +21,7 @@
 // lamports; prices are compared as (virtual quote / virtual token) ratios via cross products
 // so no floating point enters the decisions.
 
-import { BPS, type BotState, type Batch, type OrderInput, type Pubkey } from './vendor/agentfun-bot.ts';
+import { BPS, type BotState, type Batch, type OrderInput, type Pubkey } from './vendor/makefun-bot.ts';
 
 export interface Params {
   /** Entry window: youngest / oldest age (slots since create) at which a first buy may be decided. */
