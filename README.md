@@ -8,9 +8,9 @@ A make.fun entry for [Pump.fun 6H Paper Bot Sprint: Free Entry, Top 3 Win](https
 
 ## How it works
 
-- **Entry (Confirm-and-Ride)**: a coin is watched from its CreateEvent. A first buy is decided only in slots 4–60 after creation, when: the price is up 5–50% from create (never chase a big run-up — coins whose creator bought >2.5 SOL are already +77% by age 10 and then dump), at least 5 distinct non-creator buyers have shown up, net flow is positive, buyers are still accelerating (at least 2 in the last 10 slots and at least half as many as in the 10 before), and the creator has not sold. First tranche 0.1 SOL (capped at 1% of the real SOL reserve per reply).
-- **Pyramid**: up to 3 adds of 0.1 SOL, each only when the price is at least 10% above the previous buy's decision price and flow is still positive. Winners get up to ~0.4 SOL of exposure; losers stay small.
-- **Exit**: bank 40% at +60%; a trailing stop (armed at +30%, exits on a 20% pullback from the best value) lets the rare +400–900% runners ride; hard stop −20%; leave at once if the creator sells; never hold past 240 slots; exit if no trade for 120 slots.
+- **Entry (Confirm-and-Ride)**: a coin is watched from its CreateEvent. A first buy is decided only in slots 4–60 after creation, when: the price is up 5–40% from create (never chase a big run-up — coins whose creator bought >2.5 SOL are already +77% by age 10 and then dump), at least 7 distinct non-creator buyers have shown up, net flow is positive, buyers are still accelerating (at least 2 in the last 10 slots and at least half as many as in the 10 before), and the creator has not sold. First tranche 0.1 SOL (capped at 1% of the real SOL reserve per reply).
+- **Pyramid**: up to 2 adds of 0.1 SOL, each only when the price is at least 10% above the previous buy's decision price and flow is still positive. Winners get up to ~0.3 SOL of exposure; losers stay small.
+- **Exit**: bank 40% at +60%; a trailing stop (armed at +30%, exits on a 15% pullback from the best value) lets the rare +400–900% runners ride; hard stop −20%; leave at once if the creator sells; never hold past 240 slots; exit if no trade for 120 slots.
 - **Determinism**: a pure function of the batches — no clock, no randomness, no I/O. Orders are at most 16 per batch, at most 5 open positions.
 
 ## Why this shape
